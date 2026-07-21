@@ -2,7 +2,7 @@
 
 ## Overview
 
-This document tracks clinical trials relevant to affordable prosthetic solutions. These studies span 3D-printed prosthetics, cost-effective manufacturing, and accessibility research.
+This document tracks clinical trials relevant to affordable prosthetic solutions. These studies span 3D-printed prosthetics, cost-effective manufacturing, reverse innovation, and accessibility research.
 
 ---
 
@@ -71,22 +71,68 @@ This document tracks clinical trials relevant to affordable prosthetic solutions
 
 ---
 
-## 📊 Additional Search Results
+## 🆕 Newly Identified Trials (July 2026 Search)
 
-- **"prosthetic limb cost"** → 47 studies (incl. powered/passive prosthesis comparisons)
-- **"affordable prosthetic"** → 7 studies (dental prosthetics, CAD-CAM workflows)
-- **"prosthetics cost effectiveness"** → 10 studies (mostly non-limb; AI/renal included)
-- **"low-cost prosthetic"** → 39 studies (mostly cardiac valves, not limb prosthetics)
-- **"upper limb prosthesis affordable"** → 3 studies (including PLA orthopaedic spacers)
+### 6. ReMotion Prosthetic Knee — Reverse Innovation ($80 Mechanical Knee)
+| Field | Detail |
+|-------|--------|
+| **NCT ID** | [NCT04700085](https://clinicaltrials.gov/study/NCT04700085) |
+| **Title** | Reverse Innovation in Western Health Care: the ReMotion Prosthetic Knee |
+| **Status** | ✅ COMPLETED |
+| **Sponsor** | Sint Maartenskliniek |
+| **Condition** | Lower Limb Amputation Above Knee, Lower Limb Amputation Knee |
+| **Enrollment** | 9 participants |
+| **Key Insight** | The ReMotion Knee costs only **$80** vs. $1,000–$5,000 for standard mechanical knees. Originally designed for low-income countries, it is ISO 10328 certified and CE Marked. This "reverse innovation" study tested its functional mobility, balance, and walking comfort in high-income countries, showing it could drastically reduce prosthetic costs for outreach programs. |
+| **Relevance** | ⭐⭐⭐⭐⭐ — Directly validates ultra-affordable prosthetic knees for outreach distribution; cornerstone trial for cost-conscious outreach initiatives |
+
+### 7. Low Cost Prosthetic Socket for Lower Limb Amputees (Expandable Foam Method)
+| Field | Detail |
+|-------|--------|
+| **NCT ID** | [NCT04725461](https://clinicaltrials.gov/study/NCT04725461) |
+| **Title** | Low Cost Prosthetic Socket for Lower Limb Amputees |
+| **Status** | ✅ COMPLETED |
+| **Sponsor** | Shirley Ryan AbilityLab |
+| **Condition** | Amputation, Amputation Traumatic, Amputation Traumatic Limb |
+| **Enrollment** | 8 participants |
+| **Key Insight** | Developed a simplified socket fitting protocol using **expandable rigid foam** — cast in &lt;30 minutes, finished in 90 minutes. Uses 3D-printed outer shell + expanding polyurethane foam. Eliminates the need for multiple fittings and reduces fabrication cost dramatically. Designed specifically for developing countries and busy clinical settings. |
+| **Relevance** | ⭐⭐⭐⭐⭐ — Validates a fast, low-cost socket fabrication method that could be deployed in outreach settings with minimal prosthetist Support |
+
+### 8. AI-Powered 3D-Printed Robotic Hand for Transradial Amputation
+| Field | Detail |
+|-------|--------|
+| **NCT ID** | [NCT07437664](https://clinicaltrials.gov/study/NCT07437664) |
+| **Title** | Design and Fabrication of an Intelligent Robotic Hand for Grasping Various Objects Using Artificial Intelligence |
+| **Status** | 🔄 ACTIVE_NOT_RECRUITING |
+| **Sponsor** | Al-Nahrain University (Iraq) |
+| **Condition** | Transradial Amputation, Upper Limb Amputation Below Elbow |
+| **Enrollment** | 1 participant (feasibility) |
+| **Key Insight** | Integrates **3D scanning, 3D printing, and AI-based EMG pattern recognition** into a low-cost prosthetic solution. The AI adapts grasping patterns automatically, improving accuracy over traditional rule-based control. Demonstrates that affordable upper-limb prosthetics can be smart and functional. |
+| **Relevance** | ⭐⭐⭐⭐ — Shows how AI + 3D printing can make affordable upper-limb prosthetics viable for outreach; useful for future scaling |
+
+---
+
+## 📊 Search Scope Summary
+
+| Search Term | Results | Notes |
+|-------------|---------|-------|
+| `"prosthetic limb cost"` | 47 studies | Powered vs. passive comparisons |
+| `"affordable prosthetic"` | 7 studies | Dental prosthetics, CAD-CAM workflows |
+| `"prosthetics cost effectiveness"` | 10 studies | Mostly non-limb; AI/renal included |
+| `"low-cost prosthetic"` (amputation) | 3 studies | Includes new findings above |
+| `"upper limb prosthesis affordable"` | 3 studies | PLA orthopaedic spacers |
 
 ---
 
 ## 🎯 Recommended Next Steps
 
-1. **Prioritize NCT06938087 and NCT07031999** — These are the most directly relevant to affordable prosthetic outreach
-2. **Monitor NCT07215208** — CAD/CAM digital workflows can reduce prosthetic fabrication costs significantly
-3. **Set up alerts** for new trials searching: `"prosthetic" AND ("affordable" OR "low-cost" OR "3D printing" OR "additive manufacturing")`
-4. **Share findings** with all three office teams via the GitHub project board
+1. **Prioritize NCT06938087, NCT04700085, NCT04725461, and NCT07437664** — These are the most directly relevant to affordable prosthetic outreach
+2. **Monitor NCT07031999 and NCT07215208** — These address cost barriers in prosthetic-related care
+3. **Set up ClinicalTrials.gov alerts** for: `("prosthetic" AND ("affordable" OR "low-cost" OR "3D printing" OR "reverse innovation" OR "cost-effective"))`
+4. **Assign research tasks** per office:
+   - **Chicago**: Lead on socket fabrication (NCT04725461) and 3D-printed foot trials (NCT06938087)
+   - **Boston**: Lead on upper-limb AI prosthetics (NCT07437664) and powered vs. passive comparisons
+   - **Atlanta**: Lead on cost-effectiveness analysis and reverse innovation (NCT04700085)
+5. **Share findings** with all three office teams via the GitHub project board
 
 ---
 
